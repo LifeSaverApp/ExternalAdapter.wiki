@@ -39,3 +39,20 @@ e.g:
    "quoteAuthor":"Pearl Buck"
 }
 ```
+
+### 3. GET /introsde/adapter/getPictureUrl
+
+Gets image link from Instagram API.
+
+[Try](https://externaladapter.herokuapp.com/introsde/adapter/getPictureUrl)
+
+e.g:
+
+```
+{  
+   "low_resolution_url":"https://scontent.cdninstagram.com/t51.2885-15/s320x320/e35/15538202_304470796616386_372744943011102720_n.jpg?ig_cache_key=MTQxNDkwOTQzODQ2NDUxMzgwMg%3D%3D.2",
+   "standard_resolution_url":"https://scontent.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/15538202_304470796616386_372744943011102720_n.jpg?ig_cache_key=MTQxNDkwOTQzODQ2NDUxMzgwMg%3D%3D.2",
+   "link_instagram":"https://www.instagram.com/p/BOixKNFBlcKw5duLdSdHpzbJa6LUuMUjpW85400/",
+   "random_tag":"trenzodex"
+}
+```
